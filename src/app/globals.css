@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+/* ───────── Health Guttu design tokens ─────────
+   Ink/navy = structure & text · Teal/turquoise = interaction · Leaf green = "healthy / true"
+   Sun yellow = brand mascot spark (used sparingly) · Coral = "myth" only            */
+@theme {
+  --color-ink: #0b2a3c;
+  --color-navy: #071e2c;
+  --color-deep: #0a3a4a;
+  --color-teal: #0e7c86;
+  --color-turq: #2ec4b6;
+  --color-mint: #d4f3ee;
+  --color-leaf: #6fb83a;
+  --color-forest: #1b5e3f;
+  --color-paper: #fbf7ea;
+  --color-paper-2: #f3edda;
+  --color-sun: #f6c445;
+  --color-coral: #e4572e;
+  --font-display: "Baloo Tamma 2", "Noto Sans Kannada", system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", "Noto Sans Kannada", system-ui, sans-serif;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+/* Kannada needs a little more line-height & no negative tracking */
+html[lang="kn"] body { line-height: 1.85; }
+html[lang="kn"] .font-display, html[lang="kn"] h1, html[lang="kn"] h2, html[lang="kn"] h3 { letter-spacing: 0 !important; line-height: 1.35; }
+
+h1, h2, h3, .font-display { font-family: var(--font-display); font-weight: 800; letter-spacing: -0.01em; line-height: 1.08; }
+
+:focus-visible { outline: 3px solid var(--color-turq); outline-offset: 3px; border-radius: 6px; }
+::selection { background: var(--color-turq); color: var(--color-navy); }
+
+.skip-link { position: absolute; left: -999px; top: 8px; z-index: 100; background: var(--color-ink); color: #fff; padding: .6rem 1rem; border-radius: .5rem; }
+.skip-link:focus { left: 8px; }
+
+/* Character idle animation — breathing from the feet, tiny sway. Pure CSS (cheap on mid-range Android). */
+@keyframes breathe { 0%,100% { transform: scale(1,1) rotate(0deg); } 50% { transform: scale(1.012,1.022) rotate(.35deg); } }
+@keyframes floaty { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-10px) rotate(3deg); } }
+@keyframes drift { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@keyframes heartbeat { 0%,100% { transform: scale(1); } 12% { transform: scale(1.12); } 24% { transform: scale(1); } 36% { transform: scale(1.08); } 48% { transform: scale(1); } }
+@keyframes inhale { 0%,100% { transform: scale(.94); } 50% { transform: scale(1.06); } }
+@keyframes pulse-ring { 0% { transform: scale(.6); opacity: .8; } 100% { transform: scale(1.8); opacity: 0; } }
+@keyframes wiggle { 0%,100% { transform: translateX(0); } 50% { transform: translateX(4px); } }
+@keyframes spark { 0%,100% { opacity: .2; transform: scale(.7) rotate(0); } 50% { opacity: 1; transform: scale(1.1) rotate(20deg); } }
+@keyframes churn { 0%,100% { transform: scale(1,1) rotate(-2deg); } 50% { transform: scale(1.04,.96) rotate(2deg); } }
+
+.idle { transform-origin: 50% 100%; animation: breathe 4.6s ease-in-out infinite; will-change: transform; }
+.idle-2 { animation-delay: -1.4s; animation-duration: 5.2s; }
+.idle-3 { animation-delay: -2.6s; animation-duration: 4.1s; }
+.floaty { animation: floaty 6s ease-in-out infinite; }
+.heartbeat { transform-box: fill-box; transform-origin: center; animation: heartbeat 1.1s ease-in-out infinite; }
+.inhale { transform-box: fill-box; transform-origin: center; animation: inhale 4s ease-in-out infinite; }
+.churn { transform-box: fill-box; transform-origin: center; animation: churn 2.6s ease-in-out infinite; }
+.sparkle { transform-box: fill-box; transform-origin: center; animation: spark 2.4s ease-in-out infinite; }
+
+/* Hand-drawn outline helper used on cards so they feel like the comic-panel look of the videos */
+.panel { border: 3px solid var(--color-ink); box-shadow: 6px 6px 0 var(--color-ink); border-radius: 1.5rem; }
+.panel-sm { border: 3px solid var(--color-ink); box-shadow: 4px 4px 0 var(--color-ink); border-radius: 1rem; }
+.btn { display: inline-flex; align-items: center; gap: .6rem; font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; padding: .75rem 1.5rem; border-radius: 999px; border: 3px solid var(--color-ink); box-shadow: 4px 4px 0 var(--color-ink); transition: transform .18s var(--ease-out-expo), box-shadow .18s var(--ease-out-expo); line-height: 1.2; }
+.btn:hover { transform: translate(-2px,-2px); box-shadow: 6px 6px 0 var(--color-ink); }
+.btn:active { transform: translate(3px,3px); box-shadow: 1px 1px 0 var(--color-ink); }
+.btn-primary { background: var(--color-turq); color: var(--color-navy); }
+.btn-ghost { background: #fff; color: var(--color-ink); }
+.btn-dark { background: var(--color-ink); color: #fff; border-color: var(--color-ink); box-shadow: 4px 4px 0 var(--color-turq); }
+.btn-dark:hover { box-shadow: 6px 6px 0 var(--color-turq); }
+
+.marquee-track { display: flex; width: max-content; animation: drift 38s linear infinite; }
+
+/* Article typography */
+.prose-hg { max-width: none; font-size: 1.125rem; }
+.prose-hg h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); margin: 2.6rem 0 .9rem; scroll-margin-top: 6rem; }
+.prose-hg h3 { font-size: 1.45rem; margin: 2rem 0 .6rem; scroll-margin-top: 6rem; }
+.prose-hg p { margin: 0 0 1.15rem; }
+.prose-hg ul { list-style: disc; padding-left: 1.4rem; margin: 0 0 1.2rem; }
+.prose-hg ol { list-style: decimal; padding-left: 1.4rem; margin: 0 0 1.2rem; }
+.prose-hg li { margin: .3rem 0; }
+.prose-hg a { color: var(--color-teal); text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
+.prose-hg blockquote { border-left: 6px solid var(--color-turq); background: var(--color-mint); padding: 1rem 1.25rem; border-radius: 0 1rem 1rem 0; margin: 1.5rem 0; }
+.prose-hg strong { font-weight: 700; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .idle, .floaty, .heartbeat, .inhale, .churn, .sparkle, .marquee-track { animation: none !important; }
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}

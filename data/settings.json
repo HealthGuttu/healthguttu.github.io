@@ -1,0 +1,28 @@
+{
+  "siteUrl": "https://YOUR-USERNAME.github.io",
+  "social": {
+    "youtube": "https://youtube.com/@healthguttu",
+    "instagram": "https://www.instagram.com/healthguttu/",
+    "facebook": ""
+  },
+  "contactEmail": "",
+  "contactFormEndpoint": "",
+  "ga4Id": "",
+  "searchConsoleToken": "",
+  "featuredArticleSlugs": [],
+  "featuredVideoIds": [],
+  "seo": {
+    "titleTemplate": {
+      "en": "%s | Health Guttu",
+      "kn": "%s | ಹೆಲ್ತ್ ಗುಟ್ಟು"
+    },
+    "defaultDescription": {
+      "en": "Health secrets explained simply and scientifically — Kannada and English health education from Health Guttu.",
+      "kn": "ಆರೋಗ್ಯದ ಗುಟ್ಟುಗಳು… ಸರಳವಾಗಿ, ವೈಜ್ಞಾನಿಕವಾಗಿ! ಹೆಲ್ತ್ ಗುಟ್ಟುವಿನ ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್ ಆರೋಗ್ಯ ಶಿಕ್ಷಣ."
+    }
+  },
+  "disclaimer": {
+    "en": "Health Guttu provides educational information only. It is not a substitute for professional medical advice, diagnosis or treatment.",
+    "kn": "ಹೆಲ್ತ್ ಗುಟ್ಟು ಶೈಕ್ಷಣಿಕ ಮಾಹಿತಿಯನ್ನು ಮಾತ್ರ ನೀಡುತ್ತದೆ. ಇದು ವೃತ್ತಿಪರ ವೈದ್ಯಕೀಯ ಸಲಹೆ, ರೋಗನಿರ್ಣಯ ಅಥವಾ ಚಿಕಿತ್ಸೆಗೆ ಪರ್ಯಾಯವಲ್ಲ."
+  }
+}

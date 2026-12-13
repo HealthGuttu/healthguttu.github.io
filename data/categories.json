@@ -1,0 +1,194 @@
+[
+  {
+    "id": "everyday-health",
+    "slug": "everyday-health",
+    "order": 1,
+    "color": "teal",
+    "icon": "sun",
+    "host": "host",
+    "name": {
+      "en": "Everyday Health",
+      "kn": "ದಿನನಿತ್ಯದ ಆರೋಗ್ಯ"
+    },
+    "description": {
+      "en": "Habits and small choices that shape how you feel each day.",
+      "kn": "ನೀವು ಪ್ರತಿದಿನ ಹೇಗೆ ಅನಿಸುತ್ತೀರಿ ಎಂಬುದನ್ನು ರೂಪಿಸುವ ಅಭ್ಯಾಸಗಳು."
+    }
+  },
+  {
+    "id": "heart-health",
+    "slug": "heart-health",
+    "order": 2,
+    "color": "teal",
+    "icon": "heart",
+    "host": "host",
+    "name": {
+      "en": "Heart Health",
+      "kn": "ಹೃದಯದ ಆರೋಗ್ಯ"
+    },
+    "description": {
+      "en": "How your heart works and how to look after it.",
+      "kn": "ಹೃದಯ ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ, ಹೇಗೆ ಕಾಪಾಡಬೇಕು."
+    }
+  },
+  {
+    "id": "brain-nervous-system",
+    "slug": "brain-nervous-system",
+    "order": 3,
+    "color": "sun",
+    "icon": "brain",
+    "host": "host",
+    "name": {
+      "en": "Brain & Nervous System",
+      "kn": "ಮೆದುಳು ಮತ್ತು ನರವ್ಯೂಹ"
+    },
+    "description": {
+      "en": "Memory, focus, nerves and the control room of the body.",
+      "kn": "ನೆನಪು, ಏಕಾಗ್ರತೆ, ನರಗಳು ಮತ್ತು ದೇಹದ ನಿಯಂತ್ರಣ ಕೊಠಡಿ."
+    }
+  },
+  {
+    "id": "digestive-health",
+    "slug": "digestive-health",
+    "order": 4,
+    "color": "leaf",
+    "icon": "gut",
+    "host": "host",
+    "name": {
+      "en": "Digestive Health",
+      "kn": "ಜೀರ್ಣಕ್ರಿಯೆಯ ಆರೋಗ್ಯ"
+    },
+    "description": {
+      "en": "From the first bite to the last — what your gut is up to.",
+      "kn": "ಮೊದಲ ತುತ್ತಿನಿಂದ ಕೊನೆಯವರೆಗೆ — ನಿಮ್ಮ ಕರುಳು ಏನು ಮಾಡುತ್ತಿದೆ."
+    }
+  },
+  {
+    "id": "sleep-lifestyle",
+    "slug": "sleep-lifestyle",
+    "order": 5,
+    "color": "ink",
+    "icon": "moon",
+    "host": "putti",
+    "name": {
+      "en": "Sleep & Lifestyle",
+      "kn": "ನಿದ್ರೆ ಮತ್ತು ಜೀವನಶೈಲಿ"
+    },
+    "description": {
+      "en": "Sleep, movement, screens and routines that help you recharge.",
+      "kn": "ನಿದ್ರೆ, ಚಲನೆ, ಪರದೆ ಮತ್ತು ಶಕ್ತಿ ತುಂಬುವ ದಿನಚರಿ."
+    }
+  },
+  {
+    "id": "nutrition",
+    "slug": "nutrition",
+    "order": 6,
+    "color": "forest",
+    "icon": "leaf",
+    "host": "amma",
+    "name": {
+      "en": "Nutrition",
+      "kn": "ಪೋಷಣೆ"
+    },
+    "description": {
+      "en": "Food, nutrients and what a balanced plate really means.",
+      "kn": "ಆಹಾರ, ಪೋಷಕಾಂಶಗಳು ಮತ್ತು ಸಮತೋಲಿತ ತಟ್ಟೆ ಎಂದರೇನು."
+    }
+  },
+  {
+    "id": "childrens-health",
+    "slug": "childrens-health",
+    "order": 7,
+    "color": "turq",
+    "icon": "child",
+    "host": "putti",
+    "name": {
+      "en": "Children's Health",
+      "kn": "ಮಕ್ಕಳ ಆರೋಗ್ಯ"
+    },
+    "description": {
+      "en": "Growing bodies, sleep, food and everyday worries for parents.",
+      "kn": "ಬೆಳೆಯುತ್ತಿರುವ ದೇಹ, ನಿದ್ರೆ, ಆಹಾರ ಮತ್ತು ಪೋಷಕರ ಚಿಂತೆಗಳು."
+    }
+  },
+  {
+    "id": "womens-health",
+    "slug": "womens-health",
+    "order": 8,
+    "color": "teal",
+    "icon": "women",
+    "host": "amma",
+    "name": {
+      "en": "Women's Health",
+      "kn": "ಮಹಿಳೆಯರ ಆರೋಗ್ಯ"
+    },
+    "description": {
+      "en": "Health topics that matter to women at every stage of life.",
+      "kn": "ಜೀವನದ ಪ್ರತಿ ಹಂತದಲ್ಲಿ ಮಹಿಳೆಯರಿಗೆ ಮುಖ್ಯವಾದ ಆರೋಗ್ಯ ವಿಷಯಗಳು."
+    }
+  },
+  {
+    "id": "mens-health",
+    "slug": "mens-health",
+    "order": 9,
+    "color": "ink",
+    "icon": "men",
+    "host": "host",
+    "name": {
+      "en": "Men's Health",
+      "kn": "ಪುರುಷರ ಆರೋಗ್ಯ"
+    },
+    "description": {
+      "en": "Health topics that matter to men, explained plainly.",
+      "kn": "ಪುರುಷರಿಗೆ ಮುಖ್ಯವಾದ ಆರೋಗ್ಯ ವಿಷಯಗಳು, ಸರಳವಾಗಿ."
+    }
+  },
+  {
+    "id": "seasonal-health",
+    "slug": "seasonal-health",
+    "order": 10,
+    "color": "leaf",
+    "icon": "season",
+    "host": "pinni",
+    "name": {
+      "en": "Seasonal Health",
+      "kn": "ಋತುಮಾನದ ಆರೋಗ್ಯ"
+    },
+    "description": {
+      "en": "Monsoon, summer and winter — staying well as seasons change.",
+      "kn": "ಮಳೆ, ಬೇಸಿಗೆ, ಚಳಿ — ಋತು ಬದಲಾದಂತೆ ಆರೋಗ್ಯವಾಗಿರುವುದು."
+    }
+  },
+  {
+    "id": "symptoms-conditions",
+    "slug": "symptoms-conditions",
+    "order": 11,
+    "color": "forest",
+    "icon": "thermo",
+    "host": "pinni",
+    "name": {
+      "en": "Symptoms & Conditions",
+      "kn": "ಲಕ್ಷಣಗಳು ಮತ್ತು ಸ್ಥಿತಿಗಳು"
+    },
+    "description": {
+      "en": "What common symptoms mean and when to get them checked.",
+      "kn": "ಸಾಮಾನ್ಯ ಲಕ್ಷಣಗಳ ಅರ್ಥ ಮತ್ತು ಯಾವಾಗ ಪರೀಕ್ಷಿಸಿಕೊಳ್ಳಬೇಕು."
+    }
+  },
+  {
+    "id": "health-myths",
+    "slug": "health-myths",
+    "order": 12,
+    "color": "sun",
+    "icon": "bulb",
+    "host": "host",
+    "name": {
+      "en": "Health Myths",
+      "kn": "ಆರೋಗ್ಯ ಮಿಥ್ಯೆಗಳು"
+    },
+    "description": {
+      "en": "What we've all heard — and what the evidence actually says.",
+      "kn": "ನಾವೆಲ್ಲರೂ ಕೇಳಿರುವುದು — ಮತ್ತು ಸಾಕ್ಷ್ಯ ನಿಜವಾಗಿ ಏನು ಹೇಳುತ್ತದೆ."
+    }
+  }
+]

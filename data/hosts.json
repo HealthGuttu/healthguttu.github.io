@@ -1,0 +1,152 @@
+[
+  {
+    "id": "host",
+    "order": 1,
+    "placeholder": false,
+    "accent": "teal",
+    "name": {
+      "en": "The Host",
+      "kn": "ನಿರೂಪಕ"
+    },
+    "role": {
+      "en": "Everyday adult health & lifestyle",
+      "kn": "ವಯಸ್ಕರ ದಿನನಿತ್ಯದ ಆರೋಗ್ಯ ಮತ್ತು ಜೀವನಶೈಲಿ"
+    },
+    "intro": {
+      "en": "Curious, a little bit confused by his own body — just like the rest of us. He lifts the lid on what's happening inside and shows you with his see-through anatomy view.",
+      "kn": "ಕುತೂಹಲಿ, ತನ್ನದೇ ದೇಹದ ಬಗ್ಗೆ ಸ್ವಲ್ಪ ಗೊಂದಲದಲ್ಲಿರುವವನು — ನಮ್ಮೆಲ್ಲರಂತೆ. ಒಳಗೆ ಏನಾಗುತ್ತಿದೆ ಎಂದು ತನ್ನ ಪಾರದರ್ಶಕ ಅಂಗರಚನಾ ನೋಟದಿಂದ ತೋರಿಸುತ್ತಾನೆ."
+    },
+    "bubble": {
+      "en": "Let's look inside!",
+      "kn": "ಒಳಗೆ ನೋಡೋಣ!"
+    },
+    "image": "/hosts/male-front.webp",
+    "imageAlt": "Health Guttu male host in a brown jacket, waving",
+    "face": "/hosts/male-face-helpful.webp",
+    "topics": [
+      "everyday-health",
+      "heart-health",
+      "digestive-health",
+      "mens-health",
+      "health-myths"
+    ]
+  },
+  {
+    "id": "amma",
+    "order": 2,
+    "placeholder": false,
+    "accent": "forest",
+    "name": {
+      "en": "Amma",
+      "kn": "ಅಮ್ಮ"
+    },
+    "role": {
+      "en": "Nutrition, family & women's health",
+      "kn": "ಪೋಷಣೆ, ಕುಟುಂಬ ಮತ್ತು ಮಹಿಳೆಯರ ಆರೋಗ್ಯ"
+    },
+    "intro": {
+      "en": "Warm, caring and sensible. She brings kitchen-table wisdom and checks it against the science.",
+      "kn": "ಪ್ರೀತಿ, ಕಾಳಜಿ, ವಿವೇಕ. ಅಡುಗೆಮನೆಯ ಅನುಭವದ ಮಾತುಗಳನ್ನು ವಿಜ್ಞಾನದೊಂದಿಗೆ ತಾಳೆ ನೋಡುತ್ತಾಳೆ."
+    },
+    "bubble": {
+      "en": "Eat well, live well.",
+      "kn": "ಚೆನ್ನಾಗಿ ತಿನ್ನಿ, ಚೆನ್ನಾಗಿ ಬದುಕಿ."
+    },
+    "image": "/hosts/mother-front.webp",
+    "imageAlt": "Health Guttu mother host in a teal blouse and rust-orange printed skirt",
+    "face": "/hosts/mother-face-happy.webp",
+    "topics": [
+      "nutrition",
+      "womens-health",
+      "everyday-health"
+    ]
+  },
+  {
+    "id": "pinni",
+    "order": 3,
+    "placeholder": false,
+    "accent": "turq",
+    "name": {
+      "en": "Pinni",
+      "kn": "ಪಿನ್ನಿ"
+    },
+    "role": {
+      "en": "Symptoms, coughs, colds & everyday worries",
+      "kn": "ಲಕ್ಷಣಗಳು, ಕೆಮ್ಮು, ನೆಗಡಿ ಮತ್ತು ದಿನನಿತ್ಯದ ಚಿಂತೆಗಳು"
+    },
+    "intro": {
+      "en": "The one who always has a worry — a tickle in the throat, a strange ache. Pinni asks the questions we're all thinking, and gets the real answers.",
+      "kn": "ಯಾವಾಗಲೂ ಒಂದು ಚಿಂತೆ ಇರುವವರು — ಗಂಟಲಿನ ಕಿರಿಕಿರಿ, ವಿಚಿತ್ರ ನೋವು. ನಾವೆಲ್ಲ ಯೋಚಿಸುವ ಪ್ರಶ್ನೆಗಳನ್ನು ಕೇಳಿ ನಿಜವಾದ ಉತ್ತರ ಪಡೆಯುತ್ತಾರೆ."
+    },
+    "bubble": {
+      "en": "Is this normal?",
+      "kn": "ಇದು ಸಾಮಾನ್ಯವೇ?"
+    },
+    "image": "/hosts/pinni-front.webp",
+    "imageAlt": "Health Guttu character Pinni in a teal kurta",
+    "face": "/hosts/pinni-face-big.webp",
+    "topics": [
+      "symptoms-conditions",
+      "seasonal-health",
+      "everyday-health"
+    ]
+  },
+  {
+    "id": "putti",
+    "order": 4,
+    "placeholder": false,
+    "accent": "sun",
+    "name": {
+      "en": "Little Girl",
+      "kn": "ಪುಟ್ಟ ಹುಡುಗಿ"
+    },
+    "role": {
+      "en": "Children's health, sleep & growing up",
+      "kn": "ಮಕ್ಕಳ ಆರೋಗ್ಯ, ನಿದ್ರೆ ಮತ್ತು ಬೆಳವಣಿಗೆ"
+    },
+    "intro": {
+      "en": "Full of questions, big yawns and bigger appetite. She's the voice of children's health — and the reason parents lean in.",
+      "kn": "ಪ್ರಶ್ನೆಗಳು, ದೊಡ್ಡ ಆಕಳಿಕೆ, ಇನ್ನೂ ದೊಡ್ಡ ಹಸಿವು. ಮಕ್ಕಳ ಆರೋಗ್ಯದ ಧ್ವನಿ — ಪೋಷಕರು ಕಿವಿಗೊಡಲು ಕಾರಣ."
+    },
+    "bubble": {
+      "en": "Why do I yawn?",
+      "kn": "ನನಗೆ ಆಕಳಿಕೆ ಯಾಕೆ?"
+    },
+    "image": "/hosts/girl-front.webp",
+    "imageAlt": "Health Guttu little girl in a pink unicorn T-shirt and star shorts",
+    "face": "/hosts/girl-face-happy.webp",
+    "topics": [
+      "childrens-health",
+      "sleep-lifestyle",
+      "nutrition"
+    ]
+  },
+  {
+    "id": "boy",
+    "order": 5,
+    "placeholder": true,
+    "accent": "leaf",
+    "name": {
+      "en": "Little Boy",
+      "kn": "ಪುಟ್ಟ ಹುಡುಗ"
+    },
+    "role": {
+      "en": "Children's health (artwork coming)",
+      "kn": "ಮಕ್ಕಳ ಆರೋಗ್ಯ (ಚಿತ್ರ ಬರಲಿದೆ)"
+    },
+    "intro": {
+      "en": "Placeholder. The boy host's artwork wasn't included with this build — upload it in Admin → Hosts.",
+      "kn": "ತಾತ್ಕಾಲಿಕ. ಈ ಆವೃತ್ತಿಯೊಂದಿಗೆ ಹುಡುಗನ ಚಿತ್ರ ಸೇರಿಲ್ಲ — Admin → Hosts ನಲ್ಲಿ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ."
+    },
+    "bubble": {
+      "en": "Coming soon!",
+      "kn": "ಶೀಘ್ರದಲ್ಲೇ!"
+    },
+    "image": "",
+    "imageAlt": "Placeholder for the boy host",
+    "face": "",
+    "topics": [
+      "childrens-health"
+    ]
+  }
+]
